@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <test verbose="2" preserve-order="true" name="C:/Users/rekha/TestNG_Automation/APITesting/APITesting">
+
+        <classes>
+            <class name="org.example.DataDriven.DataDrivenTest">
+            <methods>
+                <include name="verifyState"/>
+                <include name="verifyState1"/>
+                <include name="verifyState2"/>
+                <include name="verifyState3"/>
+                <include name="verifyState4"/>
+            </methods>
+        </class>
+            <class name="org.example.FirstAPITest">
+                <methods>
+                    <include name="testUserAPI"/>
+                </methods>
+            </class>
+            <class name="org.example.basic.BasicTests">
+                <methods>
+                    <include name="verifyStatusCode"/>
+                    <include name="verifyCountryDetails"/>
+                    <include name="verifyPlaces"/>
+                    <include name="verifyNegative"/>
+                    <include name="verifyResponseContentType"/>
+                </methods>
+            </class>
+            <class name="org.example.crud.PetStoreAPITest">
+                <methods>
+                    <include name="getPetTest"/>
+                    <include name="postPetTest"/>
+                    <include name="getNewlyPetTest"/>
+                    <include name="getNewlyPettest"/>
+                    <include name="putPetTest"/>
+                    <include name="getUpdatedPetTest"/>
+                    <include name="deleteUpdatedPetTest"/>
+                </methods>
+            </class>
+            <class name="org.example.logs.LogsTest">
+                <methods>
+                    <include name="verifyStatusCodeWithLogs"/>
+                    <include name="verifyStatusCodeWithSpecificLogs"/>
+                </methods>
+            </class>
+            <class name="org.example.specifications.SpecificationTests">
+                <methods>
+                    <include name="verifyStatusCode"/>
+                    <include name="verifyCountryDetails"/>
+                    <include name="verifyPlaces"/>
+                    <include name="verifyResponseContentType"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
